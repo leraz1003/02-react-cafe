@@ -1,4 +1,4 @@
-import type { Vote } from "../types/votes";
+import type { Vote } from "../../types/votes";
 import styles from "./VoteStats.module.css";
 
 interface VoteStatsProps {
